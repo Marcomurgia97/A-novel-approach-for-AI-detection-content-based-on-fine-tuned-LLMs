@@ -1,0 +1,14 @@
+{
+  "results_validation": {
+    "recall": 99.88,
+    "precision": 71.07,
+    "accuracy": 79.61,
+    "f1_score": 83.05,
+    "FPR": 40.65,
+    "TP": 8240,
+    "FP": 3354,
+    "TN": 4896,
+    "FN": 10,
+    "th": 0.9244396686553955
+  }
+}
